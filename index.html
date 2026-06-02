@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shevin Fernando — Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Shevin Fernando</h1>
+      <nav>
+        <ul class="nav">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="interests.html">Interests</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero-large">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h2>Hey, I'm <span class="accent">Shevin</span>.</h2>
+          <p class="lead">I'm an IT student who's really into figuring out how things break — especially on the web. Currently learning about security, networking, and building stuff with code.</p>
+          <div class="type-wrap"><span class="typed">Student &nbsp;·&nbsp; Wannabe Pentester &nbsp;·&nbsp; Code Tinkerer</span></div>
+          <div class="hero-ctas">
+            <a class="btn" href="projects.html">See My Work</a>
+            <a class="btn ghost" href="resume.html">Resume</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="images/shevin.jpeg" alt="Shevin Fernando" class="avatar-photo">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <section class="featured">
+      <h3>Featured Project</h3>
+      <article class="project-card">
+        <div class="project-info">
+          <h4>Course Dashboard</h4>
+          <p>Built this for one of my lab assignments. It's a CRUD app that saves data to localStorage so nothing disappears when you refresh. I also tried doing client-side routing which was tricky but I got it working.</p>
+          <a class="btn ghost" href="projects.html">See all projects →</a>
+        </div>
+        <div class="project-screenshot" aria-hidden="true"></div>
+      </article>
+    </section>
+
+    <section class="highlights">
+      <article>
+        <h3>What I'm Working Towards</h3>
+        <p>I want to get good enough at security to actually work in the field. For now I'm building projects and learning as much as I can.</p>
+      </article>
+      <article>
+        <h3>What I've Done So Far</h3>
+        <p>A bunch of course projects, some personal experiments, and a lot of late nights debugging JavaScript and messing around in Linux.</p>
+      </article>
+      <article>
+        <h3>Let's Connect</h3>
+        <p>Whether it's a project, an opportunity, or just a chat about security — I'm always up for it. Use the form below or find me on LinkedIn.</p>
+      </article>
+    </section>
+    <section class="contact-section" id="contact">
+      <h3>Contact Me</h3>
+      <p>Fill in the form below and I'll get back to you as soon as I can.</p>
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="form-group">
+          <label for="cf-name">Name</label>
+          <input type="text" id="cf-name" name="name" placeholder="Your full name" required>
+          <span class="form-error" id="cf-name-err"></span>
+        </div>
+        <div class="form-group">
+          <label for="cf-email">Email</label>
+          <input type="email" id="cf-email" name="email" placeholder="your@email.com" required>
+          <span class="form-error" id="cf-email-err"></span>
+        </div>
+        <div class="form-group full">
+          <label for="cf-subject">Subject</label>
+          <input type="text" id="cf-subject" name="subject" placeholder="What's this about?" required>
+          <span class="form-error" id="cf-subject-err"></span>
+        </div>
+        <div class="form-group full">
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" name="message" rows="5" placeholder="Your message..." required></textarea>
+          <span class="form-error" id="cf-message-err"></span>
+        </div>
+        <div class="form-group full">
+          <button type="submit" class="btn">Send Message</button>
+          <p class="form-success" id="cf-success" style="display:none;">Thanks! I'll get back to you soon.</p>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>© <span id="year"></span> Shevin Fernando — made from scratch with HTML &amp; CSS</span>
+      <div class="footer-social">
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.github.com" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.tiktok.com" target="_blank" rel="noopener" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // contact form validation
+    (function () {
+      var form = document.getElementById('contact-form');
+      var fields = [
+        { id: 'cf-name',    err: 'cf-name-err',    msg: 'Please enter your name.' },
+        { id: 'cf-email',   err: 'cf-email-err',   msg: 'Please enter a valid email address.' },
+        { id: 'cf-subject', err: 'cf-subject-err', msg: 'Please enter a subject.' },
+        { id: 'cf-message', err: 'cf-message-err', msg: 'Please write a message.' }
+      ];
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var allGood = true;
+
+        fields.forEach(function (f) {
+          var el  = document.getElementById(f.id);
+          var err = document.getElementById(f.err);
+          var val = el.value.trim();
+          var ok  = val.length > 0;
+
+          if (f.id === 'cf-email') {
+            ok = ok && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+          }
+
+          if (!ok) {
+            err.textContent = f.msg;
+            el.classList.add('input-error');
+            allGood = false;
+          } else {
+            err.textContent = '';
+            el.classList.remove('input-error');
+          }
+        });
+
+        if (allGood) {
+          document.getElementById('cf-success').style.display = 'block';
+          form.reset();
+        }
+      });
+    }());
+  </script>
+</body>
+</html>

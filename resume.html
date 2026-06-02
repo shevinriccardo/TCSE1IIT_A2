@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Resume — Shevin Fernando</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Shevin Fernando</h1>
+      <nav>
+        <ul class="nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="resume.html" class="active">Resume</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="interests.html">Interests</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-banner">
+    <div class="container">
+      <h2>Resume</h2>
+      <p>My education and what I've been working on.</p>
+    </div>
+  </div>
+
+  <main class="container resume-page">
+    <div class="resume-header">
+      <div>
+        <h2>Shevin Fernando</h2>
+        <p>IT Student · Interested in Security &amp; Web Development</p>
+      </div>
+      <a class="btn" href="#">Download PDF</a>
+    </div>
+
+    <section class="resume-section">
+      <h3>Education</h3>
+      <div class="resume-entry">
+        <h4>Diploma of Information Technology</h4>
+        <p class="meta">Example Institute · Started March 2026</p>
+        <ul>
+          <li>Studying web development, networking, databases, OS fundamentals, and cyber security</li>
+          <li>Consistently getting good marks on lab submissions</li>
+          <li>Really enjoying the security modules — that's where I want to specialise</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="resume-section">
+      <h3>Projects</h3>
+      <div class="resume-entry">
+        <h4>Vulnerable Web App</h4>
+        <p class="meta">Personal Project · 2026</p>
+        <ul>
+          <li>Made a deliberately broken web app with XSS, SQLi, and CSRF holes</li>
+          <li>Wrote up how each vuln works and how to fix it — kind of like my own study notes</li>
+        </ul>
+      </div>
+      <div class="resume-entry">
+        <h4>Inventory REST API</h4>
+        <p class="meta">Lab Assignment · 2026</p>
+        <ul>
+          <li>CRUD API using Express + MongoDB with input validation</li>
+          <li>Wrote integration tests to make sure everything actually works</li>
+        </ul>
+      </div>
+      <div class="resume-entry">
+        <h4>JWT Login System</h4>
+        <p class="meta">Lab Assignment · 2026</p>
+        <ul>
+          <li>Sign-up and login with hashed passwords (bcrypt) and JWT tokens</li>
+          <li>Added token refresh so users don't get logged out randomly</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="resume-section">
+      <h3>Technical Skills</h3>
+      <div class="resume-entry">
+        <h4>Languages</h4>
+        <div class="resume-skills-list">
+          <span class="tech">HTML</span><span class="tech">CSS</span><span class="tech">JavaScript</span><span class="tech">Python</span>
+        </div>
+      </div>
+      <div class="resume-entry">
+        <h4>Security Stuff</h4>
+        <div class="resume-skills-list">
+          <span class="tech">OWASP Top 10</span><span class="tech">Web App Testing</span><span class="tech">Burp Suite (learning)</span><span class="tech">Wireshark</span>
+        </div>
+      </div>
+      <div class="resume-entry">
+        <h4>Tools I Use</h4>
+        <div class="resume-skills-list">
+          <span class="tech">Git</span><span class="tech">Linux</span><span class="tech">Docker (basic)</span><span class="tech">VS Code</span><span class="tech">Networking</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>© <span id="year"></span> Shevin Fernando</span>
+      <div class="footer-social">
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.github.com" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.tiktok.com" target="_blank" rel="noopener" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

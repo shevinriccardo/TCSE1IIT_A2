@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — Shevin Fernando</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Shevin Fernando</h1>
+      <nav>
+        <ul class="nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="interests.html">Interests</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-banner">
+    <div class="container">
+      <h2>About Me</h2>
+      <p>Who I am and what I'm trying to do with my life.</p>
+    </div>
+  </div>
+
+  <main class="container page-main">
+    <div class="about-intro">
+      <div class="about-intro-inner">
+        <img src="images/shevin.jpeg" alt="Shevin Fernando" class="about-photo">
+        <p>I'm Shevin — currently doing my Diploma in IT. I got into this because I've always been curious about how things work under the hood, and honestly, how they can be broken. I spend most of my time messing around with web security stuff, learning about networks, and trying to build things that actually work properly. I'm not an expert yet, but I'm getting there.</p>
+      </div>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-card">
+        <h3>Where I Want to Be</h3>
+        <ul>
+          <li>Land a role in security — maybe SOC analyst or junior pentester to start</li>
+          <li>Get involved in some open-source security tools</li>
+          <li>Actually compete properly in CTF events (not just watch walkthroughs)</li>
+        </ul>
+      </div>
+
+      <div class="about-card">
+        <h3>Stuff I've Done</h3>
+        <ul>
+          <li>Got some of the best marks in my IT labs</li>
+          <li>Built a couple of mini-projects that use proper input validation and CSP headers</li>
+          <li>Finished modules on web dev, networking, and cyber security basics</li>
+        </ul>
+      </div>
+
+      <div class="about-card">
+        <h3>Things I Nerd Out About</h3>
+        <ul>
+          <li>Web app security — OWASP Top 10 is my go-to reading</li>
+          <li>Network traffic and figuring out what's happening on the wire</li>
+          <li>Red team / blue team concepts (still very much learning)</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section-img-wrap">
+      <h3>My Workspace</h3>
+      <img
+        src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1200&q=80"
+        alt="A coding workspace with multiple monitors showing code"
+        class="section-img"
+      >
+      <p class="img-caption">Photo by <a href="https://unsplash.com/@itorluis" target="_blank" rel="noopener">Ilya Pavlov</a> on <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>© <span id="year"></span> Shevin Fernando</span>
+      <div class="footer-social">
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.github.com" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.tiktok.com" target="_blank" rel="noopener" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

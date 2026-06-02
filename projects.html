@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Projects — Shevin Fernando</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Shevin Fernando</h1>
+      <nav>
+        <ul class="nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html" class="active">Projects</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="interests.html">Interests</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-banner">
+    <div class="container">
+      <h2>My Projects</h2>
+      <p>Things I've built for class, labs, and just because I wanted to learn.</p>
+    </div>
+  </div>
+
+  <main class="container page-main">
+
+    <div class="section-img-wrap" style="margin-bottom: 2rem;">
+      <h3>In The Trenches</h3>
+      <img
+        src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=80"
+        alt="Cybersecurity lock icon glowing on a dark digital background"
+        class="section-img"
+      >
+      <p class="img-caption">Photo by <a href="https://unsplash.com/@markusspiske" target="_blank" rel="noopener">Markus Spiske</a> on <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></p>
+    </div>
+
+    <section class="projects-list">
+      <article class="project">
+        <h3>React Dashboard</h3>
+        <p>Tried building a single-page app with React. It's got routing between pages, some state management with Redux, and it's responsive. Took me a while to get the hang of component lifecycle stuff.</p>
+        <div class="tech-list">
+          <span class="tech">React</span><span class="tech">Redux</span><span class="tech">CSS</span><span class="tech">Jest</span>
+        </div>
+        <div class="project-actions"><a class="btn ghost" href="#">View Code</a></div>
+      </article>
+
+      <article class="project">
+        <h3>Fake Online Store</h3>
+        <p>A mock e-commerce site with product pages, a shopping cart, and a pretend checkout. I used React Context instead of Redux here. Also added some accessibility features because our tutor kept going on about ARIA labels.</p>
+        <div class="tech-list">
+          <span class="tech">React</span><span class="tech">Context API</span><span class="tech">HTML</span><span class="tech">ARIA</span>
+        </div>
+        <div class="project-actions"><a class="btn ghost" href="#">Live Demo</a></div>
+      </article>
+
+      <article class="project">
+        <h3>Inventory API</h3>
+        <p>A REST API I made with Express and MongoDB. You can create, read, update and delete inventory items. I added validation so it doesn't just accept any garbage input, and wrote some tests for it too.</p>
+        <div class="tech-list">
+          <span class="tech">Node.js</span><span class="tech">Express</span><span class="tech">MongoDB</span>
+        </div>
+        <div class="project-actions"><a class="btn ghost" href="#">Repository</a></div>
+      </article>
+
+      <article class="project">
+        <h3>Login System with JWT</h3>
+        <p>Built a proper auth system — users can sign up, log in, and it gives them a token. Passwords are hashed with bcrypt and tokens refresh automatically. Learned a lot about session security doing this one.</p>
+        <div class="tech-list">
+          <span class="tech">Express</span><span class="tech">JWT</span><span class="tech">bcrypt</span>
+        </div>
+        <div class="project-actions"><a class="btn ghost" href="#">View Code</a></div>
+      </article>
+
+      <article class="project">
+        <h3>Spam Detector (Flask)</h3>
+        <p>A tiny Flask API that runs a spam classification model. I followed a tutorial to train it with scikit-learn and then wrapped it in a Docker container. The CI script is basic but it works.</p>
+        <div class="tech-list">
+          <span class="tech">Python</span><span class="tech">Flask</span><span class="tech">scikit-learn</span><span class="tech">Docker</span>
+        </div>
+        <div class="project-actions"><a class="btn ghost" href="#">Run Locally</a></div>
+      </article>
+
+      <article class="project">
+        <h3>Monitoring with Docker Compose</h3>
+        <p>Set up Prometheus and Grafana in Docker Compose to monitor a sample app. Mostly did this to understand how observability works — the dashboards look cool once you get them going.</p>
+        <div class="tech-list">
+          <span class="tech">Docker</span><span class="tech">Prometheus</span><span class="tech">Grafana</span>
+        </div>
+        <div class="project-actions"><a class="btn ghost" href="#">Compose File</a></div>
+      </article>
+
+      <article class="project">
+        <h3>Log Pipeline (SIEM-ish)</h3>
+        <p>Tried to set up a basic log pipeline using ELK stack. App logs get shipped through Logstash into Elasticsearch, then you can see them in Kibana. Not production-ready by any means, but it taught me how log correlation works.</p>
+        <div class="tech-list">
+          <span class="tech">ELK Stack</span><span class="tech">Logstash</span><span class="tech">Kibana</span>
+        </div>
+        <div class="project-actions"><a class="btn ghost" href="#">Docs</a></div>
+      </article>
+
+      <article class="project">
+        <h3>Vulnerable Web App (on purpose)</h3>
+        <p>I built a deliberately broken web app to practice finding and fixing XSS, SQL injection, and CSRF. Each vuln has notes on how to exploit it and how to patch it. Good for studying.</p>
+        <div class="tech-list">
+          <span class="tech">HTML</span><span class="tech">JavaScript</span><span class="tech">CSP</span>
+        </div>
+        <div class="project-actions"><a class="btn ghost" href="#">Try It</a></div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>© <span id="year"></span> Shevin Fernando</span>
+      <div class="footer-social">
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.github.com" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.tiktok.com" target="_blank" rel="noopener" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

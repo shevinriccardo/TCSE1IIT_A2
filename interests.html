@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Interests — Shevin Fernando</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Shevin Fernando</h1>
+      <nav>
+        <ul class="nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="interests.html" class="active">Interests</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-banner">
+    <div class="container">
+      <h2>Interests</h2>
+      <p>What I do when I'm not stuck on assignments.</p>
+    </div>
+  </div>
+
+  <main class="container interests-page">
+    <div class="interest-intro">
+      <p>I try to keep learning even outside of class. Some of it is security-related, some of it is just stuff I find fun. Here's what I spend my free time on.</p>
+    </div>
+
+    <div class="interests-grid">
+      <div class="interest-card">
+        <h3>Security &amp; CTFs</h3>
+        <ul>
+          <li>CTF challenges — mostly web and reverse engineering ones (I'm still pretty bad at crypto)</li>
+          <li>Running VMs and containers to set up mini networks at home</li>
+          <li>Reading vulnerability writeups and trying to reproduce them</li>
+        </ul>
+      </div>
+
+      <div class="interest-card">
+        <h3>Hobbies</h3>
+        <ul>
+          <li>Photography — usually landscapes but I edit everything in Lightroom</li>
+          <li>Reading tech blogs and Hacker News (mostly lurking)</li>
+          <li>Messing around with random GitHub repos and scripts</li>
+        </ul>
+      </div>
+
+      <div class="interest-card">
+        <h3>Things I Want to Learn Next</h3>
+        <ul>
+          <li>Properly understand threat modelling and network defence</li>
+          <li>Actually submit a PR to an open-source project</li>
+          <li>Maybe work towards a cert like CompTIA Security+ eventually</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section-img-wrap">
+      <h3>Through The Lens</h3>
+      <img
+        src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1200&q=80"
+        alt="Mountain landscape at sunrise with dramatic clouds"
+        class="section-img"
+      >
+      <p class="img-caption">Photo by <a href="https://unsplash.com/@samferrara" target="_blank" rel="noopener">Samuel Ferrara</a> on <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>© <span id="year"></span> Shevin Fernando</span>
+      <div class="footer-social">
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.github.com" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.tiktok.com" target="_blank" rel="noopener" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
